@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "articles": [
     {
       "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
@@ -10,14 +10,14 @@
     {
       "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
       "content": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "titleZh": "亚马逊表示，黑客的AI代理在几乎没有人工干预的情况下发现了零日漏洞并进行了利用",
+      "titleZh": "亚马逊表示，黑客的AI代理在几乎没有人为干预的情况下发现了零日漏洞并进行了利用",
       "contentZh": "事实证明，Cairn AI框架对防御者和攻击者来说都是一大福音。"
     },
     {
       "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
       "content": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
       "titleZh": "研究人员在人工智能供应链中植入了 200 万只“金丝雀”。一场隐私灾难浮出水面。",
-      "contentZh": "使用包含唯一、可追踪密钥的提示进行测试，结果证明数据无法保持私密性。"
+      "contentZh": "使用包含唯一可追踪密钥的提示进行测试，结果证明数据无法保持私密性。"
     },
     {
       "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
@@ -26,16 +26,16 @@
       "contentZh": "一名25岁的男子被指控在咖啡店尾随员工，并“咄咄逼人”地驾车追逐。"
     },
     {
-      "title": "Netflix’s coziest show has made a very quiet return",
-      "content": "The bigger Netflix gets, the easier it is to miss stuff. This is true of all digital platforms, of course, but it's especially true of Netflix of late, as the streaming service's lineup now also includes a growing library of reality shows, live-programming, and even games. It makes it easy for some of the best [&#8230;]",
-      "titleZh": "Netflix最温馨的节目悄然回归",
-      "contentZh": "Netflix 规模越大，就越容易错过精彩内容。当然，所有数字平台都是如此，但最近Netflix尤其如此，因为该流媒体服务的内容阵容现在还包括不断扩充的真人秀、直播节目甚至游戏库。这使得一些最优秀的……很容易被错过。"
+      "title": "The best Cyber Monday deals you can already shop",
+      "content": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are [&#8230;]",
+      "titleZh": "您已经可以购买的最佳网络星期一优惠",
+      "contentZh": "网络星期一即将到来，这是您在节日前最后一次以超值优惠购买我们最喜爱的商品和装备的机会。自黑色星期五正式开启以来，我们一直在密切关注优惠行情，好消息是，此后情况变化不大。许多超值优惠都是 […]"
     },
     {
-      "title": "The Garmin Forerunner 265S is down to $300, its best price of the year",
-      "content": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a few years ago, I called it the Goldilocks [&#8230;]",
-      "titleZh": "Garmin Forerunner 265S降至300美元，创下今年最低价",
-      "contentZh": "Forerunner 265S可能不是最新款或最炫酷的佳明手表，但它是我在测试中一直最喜欢的一款。对于手腕较小的跑步者来说，它非常合适。得益于OLED触摸屏，这款手表的电池续航时间相当不错。几年前我评测这款手表时，称之为“金发姑娘” […]"
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "content": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
+      "titleZh": "黄仁勋计划本周在国会作证",
+      "contentZh": "英伟达时任时不任的首席执行官定于本周在国会参众两院作证。周三，英伟达总法律顾问蒂姆·泰特（Tim Teter）也将在闭门会议上接受众议院部分委员会成员的质询。周二，包括情报委员会和外交事务委员会在内的三个众议院委员会的成员将与黄仁勋会面 […]"
     }
   ],
   "vocab": [
@@ -46,10 +46,6 @@
     {
       "word": "privacy",
       "meaning": "隐私"
-    },
-    {
-      "word": "platform",
-      "meaning": "平台"
     }
   ]
 }
