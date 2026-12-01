@@ -1,41 +1,41 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "articles": [
+    {
+      "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
+      "content": "\"We made our accounting folks extremely ecstatic.\"",
+      "titleZh": "",
+      "contentZh": ""
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "content": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "titleZh": "",
+      "contentZh": ""
+    },
     {
       "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
       "content": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "titleZh": "Backblaze解释了为何要与广告商共享客户信息",
-      "contentZh": "Backblaze 告诉 Ars，它不会与广告商共享用户的备份和存储文件。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "Amazon says hackers&#039; AI agents found and exploited 0-day with little human input",
       "content": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "titleZh": "亚马逊表示，黑客的AI代理在几乎没有人为干预的情况下发现了零日漏洞并进行了利用",
-      "contentZh": "事实证明，Cairn AI框架对防御者和攻击者来说都是一大福音。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "content": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "titleZh": "研究人员在人工智能供应链中植入了 200 万只“金丝雀”。一场隐私灾难浮出水面。",
-      "contentZh": "使用包含唯一可追踪密钥的提示进行测试，结果证明数据无法保持私密性。"
+      "title": "Threads will let you suggest and vote for new communities",
+      "content": "Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a community. Threads first began testing communities last year as a way to connect people with similar interests. It started by creating dedicated spaces [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "Man hired by Russia spied on Silicon Valley tech and defense company, feds say",
-      "content": "25-year-old accused of stalking employees at coffee shop and in an \"aggressive\" car pursuit.",
-      "titleZh": "联邦调查局称，一名受雇于俄罗斯的男子曾对硅谷的科技和国防公司进行间谍活动",
-      "contentZh": "一名25岁的男子被指控在咖啡店尾随员工，并“咄咄逼人”地驾车追逐。"
-    },
-    {
-      "title": "The best Cyber Monday deals you can already shop",
-      "content": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are [&#8230;]",
-      "titleZh": "您已经可以购买的最佳网络星期一优惠",
-      "contentZh": "网络星期一即将到来，这是您在节日前最后一次以超值优惠购买我们最喜爱的商品和装备的机会。自黑色星期五正式开启以来，我们一直在密切关注优惠行情，好消息是，此后情况变化不大。许多超值优惠都是 […]"
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "content": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
-      "titleZh": "黄仁勋计划本周在国会作证",
-      "contentZh": "英伟达时任时不任的首席执行官定于本周在国会参众两院作证。周三，英伟达总法律顾问蒂姆·泰特（Tim Teter）也将在闭门会议上接受众议院部分委员会成员的质询。周二，包括情报委员会和外交事务委员会在内的三个众议院委员会的成员将与黄仁勋会面 […]"
+      "title": "Disney Plus finishes adding Hulu’s biggest features",
+      "content": "The Disney Plus app is finally finishing its merge with Hulu. An update rolling out over the next few days will give Hulu with Live TV subscribers access to more than 100 channels through Disney Plus, along with premium streaming add-ons. This update will complete Disney's years-long effort to combine its streaming apps, which began [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     }
   ],
   "vocab": [
@@ -44,8 +44,12 @@
       "meaning": "利用/漏洞利用"
     },
     {
-      "word": "privacy",
-      "meaning": "隐私"
+      "word": "feature",
+      "meaning": "功能/特性"
+    },
+    {
+      "word": "platform",
+      "meaning": "平台"
     }
   ]
 }
