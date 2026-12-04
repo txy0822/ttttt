@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "articles": [
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "content": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "titleZh": "美国国家安全局建议立即过渡到量子安全加密。您需要了解的事项。",
+      "contentZh": "显然有什么事情正在发生，但由于美国国家安全局的含糊其辞，很难知道具体是什么。"
+    },
     {
       "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
       "content": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "titleZh": "抛开夸大其词的说法。以下是Anthropic的加密论文的真正含义。",
-      "contentZh": "新算法极其不切实际。但它之所以重要，原因如下。"
+      "titleZh": "抛开夸张的说法。以下是Anthropic的加密论文的真正含义。",
+      "contentZh": "新算法完全不切实际。但它之所以重要，原因如下。"
     },
     {
       "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
       "content": "\"We made our accounting folks extremely ecstatic.\"",
-      "titleZh": "VMware 迁移使 Romanoff Renovations 的 IT 成本降低了 40%",
-      "contentZh": "“我们让我们的会计人员兴奋不已。”"
+      "titleZh": "VMware 迁移将 Romanoff Renovations 的 IT 成本降低了 40%",
+      "contentZh": "“我们让我们的会计人员非常高兴。”"
     },
     {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
       "content": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "titleZh": "亚马逊再次进军生产力软件领域，这一次借助的是AI代理",
+      "titleZh": "亚马逊再次进军生产力软件领域，这一次借助了AI代理",
       "contentZh": "AI 代理可以编辑文档、电子表格、演示文稿，并在其中留下评论。"
     },
     {
-      "title": "Backblaze explains why it&#039;s sharing customer information with advertisers",
-      "content": "Backblaze tells Ars it won't share users' backup, storage files with advertisers.",
-      "titleZh": "Backblaze解释了为何要与广告商共享客户信息",
-      "contentZh": "Backblaze 告诉 Ars，它不会与广告商共享用户的备份和存储文件。"
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "content": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said [&#8230;]",
+      "titleZh": "特斯拉股东盛赞埃隆·马斯克及其机器人，并避免SpaceX合并谈判",
+      "contentZh": "在周四于奥斯汀举行的特斯拉年度股东大会上，股东们花了90分钟大肆吹捧埃隆·马斯克的科幻路线图——自动驾驶出租车、人形机器人大军和“富足”的未来——却刻意回避了那头价值3.7万亿美元的“大象”：与SpaceX的潜在合并。他们回避这个话题的原因从一开始就很明显：特斯拉表示 […]"
     },
     {
-      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
-      "content": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the [&#8230;]",
-      "titleZh": "Google Meet 的新“正在录制”徽章显示正在录制通话",
-      "contentZh": "Google 将在 Meet 通话中添加一个醒目的新“正在录制”徽章，以指示何时正在使用录制或转录等功能。正如一篇博客文章中所述：为了更清楚地表明会议正在被录制，网页版 Google Meet 将在 […] 的右上角引入一个统一的“正在录制”徽章。"
-    },
-    {
-      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-      "content": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy [&#8230;]",
-      "titleZh": "Cricut Joy 2 现享 60 美元优惠，并附赠足够完成 150 个项目的材料",
-      "contentZh": "一些最贴心的节日礼物是让您自己动手制作的礼物。Cricut Joy 2是一款小型切割机，即使您不认为自己特别有创意，也能轻松制作个性化的手提包、贴纸、水瓶、书签、卡片和其他礼物。现在，您可以购买 […]"
+      "title": "Silicon Valley, is this your king?",
+      "content": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
+      "titleZh": "硅谷，这是你们的王者吗？",
+      "contentZh": "你知道吗？很多人工智能的拥趸都告诉我，黄仁勋是一位不可或缺的天才，Nvidia——不，是整个人工智能行业——都离不开他，他能力超群，谈判达成了其他人根本无法达成的供应链交易。而在参议院银行委员会上，我看到的是……"
     }
   ],
   "vocab": [
@@ -46,10 +46,6 @@
     {
       "word": "encryption",
       "meaning": "加密"
-    },
-    {
-      "word": "feature",
-      "meaning": "功能/特性"
     }
   ]
 }
