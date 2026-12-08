@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "articles": [
     {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
@@ -10,32 +10,32 @@
     {
       "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
       "content": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "titleZh": "别管夸大其词。以下是Anthropic的加密论文的真正含义。",
-      "contentZh": "新算法极不实用。但它之所以重要，原因如下。"
+      "titleZh": "抛开夸张的说法。以下是Anthropic的加密论文的真正含义。",
+      "contentZh": "新算法极其不切实际。但它之所以重要，原因如下。"
     },
     {
       "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
       "content": "\"We made our accounting folks extremely ecstatic.\"",
-      "titleZh": "VMware 迁移将 Romanoff Renovations 的 IT 成本降低了 40%",
+      "titleZh": "VMware 迁移使 Romanoff Renovations 的 IT 成本降低了 40%",
       "contentZh": "“我们让我们的会计人员非常高兴。”"
     },
     {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
       "content": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "titleZh": "亚马逊再次进军生产力软件领域，这一次借助的是AI代理",
-      "contentZh": "AI 代理可以编辑文档、电子表格、演示文稿，并留下评论。"
+      "titleZh": "亚马逊再次进军生产力软件领域，这一次借助了AI代理",
+      "contentZh": "AI 代理可以对文档、电子表格、演示文稿进行编辑，并留下评论。"
     },
     {
-      "title": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-      "content": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself. The trailer follows a teaser the other day, and has been playing in front of the re-release of the live-action Spider-Man: Brand New [&#8230;]",
-      "titleZh": "《蜘蛛侠：纵横宇宙》的首支预告片提出了一个问题：是什么让迈尔斯成为英雄？",
-      "contentZh": "《蜘蛛侠：纵横宇宙》的首支预告片已经发布，但它并没有将重点放在电影中庞大的蜘蛛侠多元宇宙上，而是更关注迈尔斯·莫拉莱斯与自己相遇时会发生什么。这部预告片紧随前几天的预告片之后，一直在真人版《蜘蛛侠：英雄无归》的重映前播放……"
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "content": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at [&#8230;]",
+      "titleZh": "乐高开始出货3D打印零件，例如这款可正常运转的时钟齿轮箱",
+      "contentZh": "乐高智能积木可能并不是乐高集团今年推出的真正技术奇迹。该公司已开始生产含有微型工作机制的新型乐高积木——据报道，这些积木是用塑料3D打印而成，然后用激光熔合在一起！今天，该公司发布了其有史以来推出的第三款3D打印元件，[…]"
     },
     {
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "content": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups [&#8230;]",
-      "titleZh": "据报道，特朗普利用TikTok和解款项为华盛顿拱门和宴会厅项目提供资金",
-      "contentZh": "《纽约时报》报道称，特朗普政府动用了TikTok和解案的3亿美元款项，用于资助其对华盛顿特区的大规模改造，包括停滞不前的拱门项目和白宫宴会厅。《纽约时报》指出，此类和解款项通常会存入美国财政部，或直接支付给……团体。"
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "content": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was [&#8230;]",
+      "titleZh": "已确认：宏碁和百思买1300美元的游戏掌机价格好得令人难以置信",
+      "contentZh": "您是否对以1300美元的价格从宏碁购买当今最佳掌机游戏处理器感到兴奋，而不是花1800美元购买配备英特尔G3 Extreme的微星掌机？恐怕这不可能实现——事实证明，只有宏碁首批出货的宏碁Predator Atlas 8（几乎瞬间售罄）才是……"
     }
   ],
   "vocab": [
@@ -46,10 +46,6 @@
     {
       "word": "encryption",
       "meaning": "加密"
-    },
-    {
-      "word": "settlement",
-      "meaning": "和解"
     }
   ]
 }
