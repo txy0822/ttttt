@@ -1,6 +1,12 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "articles": [
+    {
+      "title": "Microsoft president says AI models converse using &quot;language&quot; humans don&#039;t understand",
+      "content": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "titleZh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行交流",
+      "contentZh": "高管提出对“被认为过于危险”的车型进行预发布测试或停产。"
+    },
     {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "content": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
@@ -10,42 +16,48 @@
     {
       "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
       "content": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "titleZh": "抛开夸张的说法。以下是Anthropic的加密论文的真正含义。",
-      "contentZh": "新算法极其不切实际。但它之所以重要，原因如下。"
+      "titleZh": "抛开夸大其词的说法。以下是Anthropic的加密论文的真正含义。",
+      "contentZh": "新算法完全不切实际。但它之所以重要，原因如下。"
     },
     {
       "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
       "content": "\"We made our accounting folks extremely ecstatic.\"",
-      "titleZh": "VMware 迁移使 Romanoff Renovations 的 IT 成本降低了 40%",
-      "contentZh": "“我们让我们的会计人员非常高兴。”"
+      "titleZh": "VMware 迁移将 Romanoff Renovations 的 IT 成本降低了 40%",
+      "contentZh": "“我们让我们的会计人员兴奋不已。”"
     },
     {
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "content": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "titleZh": "亚马逊再次进军生产力软件领域，这一次借助了AI代理",
-      "contentZh": "AI 代理可以对文档、电子表格、演示文稿进行编辑，并留下评论。"
+      "title": "Oof, tech really got expensive this year",
+      "content": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines. At $599 for the base model, it was hard to beat. But thanks to RAMaggedon, that deal is [&#8230;]",
+      "titleZh": "哎呀，今年的科技产品真贵啊",
+      "contentZh": "2026年初，Mac Mini的性价比极高，以至于一机难求。人工智能爱好者一时兴起，纷纷大量购买，用来搭建实验性的OpenClaw机器。基础款售价599美元，性价比无出其右。但由于RAMaggedon，这款产品已经 […]"
     },
     {
-      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-      "content": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at [&#8230;]",
-      "titleZh": "乐高开始出货3D打印零件，例如这款可正常运转的时钟齿轮箱",
-      "contentZh": "乐高智能积木可能并不是乐高集团今年推出的真正技术奇迹。该公司已开始生产含有微型工作机制的新型乐高积木——据报道，这些积木是用塑料3D打印而成，然后用激光熔合在一起！今天，该公司发布了其有史以来推出的第三款3D打印元件，[…]"
-    },
-    {
-      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-      "content": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was [&#8230;]",
-      "titleZh": "已确认：宏碁和百思买1300美元的游戏掌机价格好得令人难以置信",
-      "contentZh": "您是否对以1300美元的价格从宏碁购买当今最佳掌机游戏处理器感到兴奋，而不是花1800美元购买配备英特尔G3 Extreme的微星掌机？恐怕这不可能实现——事实证明，只有宏碁首批出货的宏碁Predator Atlas 8（几乎瞬间售罄）才是……"
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "content": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]",
+      "titleZh": "纽约州州长表示，在人工智能的帮助下，她进行了“500多项”改革",
+      "contentZh": "纽约州州长凯西·霍楚（Kathy Hochul）周三宣布，将在数十个州政府机构实施数百项监管改革和变更，这是利用人工智能削减官僚主义的大规模举措的一部分，未来还将有更多变更。在与The Verge分享的一份草案中，霍楚尔的办公室概述了516项拟议的监管变更，涉及……"
     }
   ],
   "vocab": [
+    {
+      "word": "artificial intelligence",
+      "meaning": "人工智能"
+    },
     {
       "word": "algorithm",
       "meaning": "算法"
     },
     {
+      "word": "regulatory",
+      "meaning": "监管的"
+    },
+    {
       "word": "encryption",
       "meaning": "加密"
+    },
+    {
+      "word": "announce",
+      "meaning": "宣布"
     }
   ]
 }
