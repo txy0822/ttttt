@@ -1,55 +1,47 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "articles": [
+    {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "content": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "titleZh": "Backblaze客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
+      "contentZh": "Backblaze 也曾在 2021 年意外地在一些网站页面上添加了 Facebook 像素。"
+    },
     {
       "title": "Microsoft president says AI models converse using &quot;language&quot; humans don&#039;t understand",
       "content": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "titleZh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行交流",
+      "titleZh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行对话",
       "contentZh": "高管提出对“被认为过于危险”的车型进行预发布测试或停产。"
     },
     {
       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "content": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "titleZh": "美国国家安全局建议立即过渡到量子安全加密。您需要了解的信息。",
+      "titleZh": "美国国家安全局建议立即过渡到量子安全的加密技术。您需要了解的信息。",
       "contentZh": "显然有什么事情正在发生，但由于美国国家安全局的含糊其辞，很难知道具体是什么。"
     },
     {
       "title": "Forget the hyperbole. Here&#039;s what Anthropic&#039;s encryption paper really means.",
       "content": "New algorithm is wildly impractical. Here's why it matters anyway.",
       "titleZh": "抛开夸大其词的说法。以下是Anthropic的加密论文的真正含义。",
-      "contentZh": "新算法完全不切实际。但它之所以重要，原因如下。"
+      "contentZh": "新算法极不实用。但它之所以重要，原因如下。"
     },
     {
-      "title": "VMware migration reduces Romanoff Renovations&#039; IT costs by 40 percent",
-      "content": "\"We made our accounting folks extremely ecstatic.\"",
-      "titleZh": "VMware 迁移将 Romanoff Renovations 的 IT 成本降低了 40%",
-      "contentZh": "“我们让我们的会计人员兴奋不已。”"
+      "title": "You can now ask Gemini for Home to remember things you might forget",
+      "content": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday. In addition to Google expanding early access for Gemini for Home to more countries including Brazil, India, and South Korea later this month, Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by [&#8230;]",
+      "titleZh": "您现在可以要求 Gemini for Home 记住您可能会忘记的事情",
+      "contentZh": "昨天，Google 宣布了 Google Home 和 Gemini for Home 的下一次双周更新。除了 Google 将于本月晚些时候将 Gemini for Home 的抢先体验扩展至更多国家/地区（包括巴西、印度和韩国）之外，美国的 Google Home Premium 订阅者现在还可以通过……要求 Gemini 记住并回忆个人信息。"
     },
     {
-      "title": "Oof, tech really got expensive this year",
-      "content": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines. At $599 for the base model, it was hard to beat. But thanks to RAMaggedon, that deal is [&#8230;]",
-      "titleZh": "哎呀，今年的科技产品真贵啊",
-      "contentZh": "2026年初，Mac Mini的性价比极高，以至于一机难求。人工智能爱好者一时兴起，纷纷大量购买，用来搭建实验性的OpenClaw机器。基础款售价599美元，性价比无出其右。但由于RAMaggedon，这款产品已经 […]"
-    },
-    {
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "content": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]",
-      "titleZh": "纽约州州长表示，在人工智能的帮助下，她进行了“500多项”改革",
-      "contentZh": "纽约州州长凯西·霍楚（Kathy Hochul）周三宣布，将在数十个州政府机构实施数百项监管改革和变更，这是利用人工智能削减官僚主义的大规模举措的一部分，未来还将有更多变更。在与The Verge分享的一份草案中，霍楚尔的办公室概述了516项拟议的监管变更，涉及……"
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "content": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]",
+      "titleZh": "我戴了一周谷歌的时尚新款AI眼镜",
+      "contentZh": "本周早些时候，我站在纽约公共图书馆外面，在出租车的喧嚣声中大声喊叫着与Gemini聊天。这位人工智能助手通过我头上的Android XR眼镜聆听，推荐了几家附近的咖啡馆，这些咖啡馆供应小食，而且拍起照来很酷。它最 […]"
     }
   ],
   "vocab": [
     {
-      "word": "artificial intelligence",
-      "meaning": "人工智能"
-    },
-    {
       "word": "algorithm",
       "meaning": "算法"
-    },
-    {
-      "word": "regulatory",
-      "meaning": "监管的"
     },
     {
       "word": "encryption",
