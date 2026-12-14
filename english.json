@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "articles": [
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "content": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "titleZh": "",
+      "contentZh": ""
+    },
     {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "content": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "titleZh": "一个严重的Windows漏洞正被黑客大规模利用",
-      "contentZh": "数以千计的组织已经遭受了 NemesIIS 漏洞攻击。许多人可能还不知道。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "content": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "titleZh": "Backblaze客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
-      "contentZh": "Backblaze 也曾在 2021 年意外地在一些网站页面上添加了 Facebook 像素。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "Microsoft president says AI models converse using &quot;language&quot; humans don&#039;t understand",
       "content": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "titleZh": "微软总裁表示，人工智能模型使用人类无法理解的“语言”进行对话",
-      "contentZh": "高管提出对“被认为过于危险”的车型进行预发布测试或停产。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "content": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "titleZh": "美国国家安全局建议立即过渡到量子安全的加密技术。您需要了解的事项。",
-      "contentZh": "显然有什么事情正在发生，但由于美国国家安全局的含糊其辞，很难知道具体是什么。"
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "content": "Today, I&#8217;m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "The Alexa Photo Frame is a great gift now that it’s nearly 50 percent off",
-      "content": "If you’re looking for a sentimental gift this holiday season, Amazon’s new Alexa Photo Frame makes it easy to revisit old photos without having to regularly update the frame yourself. And right now, you can buy the digital photo frame in black at Amazon, Best Buy, and Target for $114.99 ($85 off), which matches its [&#8230;]",
-      "titleZh": "Alexa相框现在有近五折优惠，是一款非常棒的礼物。",
-      "contentZh": "如果您想在这个节日季送上一份有纪念意义的礼物，亚马逊全新推出的Alexa相框可以让您轻松重温旧照片，而无需定期亲自更换相框中的照片。目前，您可以在亚马逊、百思买和塔吉特以 114.99 美元（立减 85 美元）的价格购买黑色款数字相框，这与 […]"
-    },
-    {
-      "title": "Marvel’s Wolverine for PS5 is half off for the next several hours",
-      "content": "Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99 during Black Friday, another $15 off that sale price is a nice holiday deal. The price will go back up at [&#8230;]",
-      "titleZh": "接下来几个小时内，PS5版《漫威金刚狼》半价优惠",
-      "contentZh": "亚马逊正在为Prime会员提供限时优惠，让他们能够以迄今为止最优惠的价格购买Insomniac Games开发的第三人称砍杀游戏《漫威金刚狼》。原价69.99美元，但在最近的黑色星期五期间降至49.99美元，在此售价基础上再降15美元，堪称不错的节日优惠。价格将在[…]后恢复原价。"
+      "title": "First Love is the most charming synth I’ve played in a long time",
+      "content": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     }
   ],
   "vocab": [
@@ -46,6 +46,10 @@
     {
       "word": "exploit",
       "meaning": "利用/漏洞利用"
+    },
+    {
+      "word": "platform",
+      "meaning": "平台"
     }
   ]
 }
