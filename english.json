@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "articles": [
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "content": "The NemesIIS fallout is still very much in play.",
+      "titleZh": "有史以来最严重的Windows漏洞之一不断受到攻击",
+      "contentZh": "NemesIIS 的影响仍在持续发酵。"
+    },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "content": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "VMware 现在要求使用“已验证权限的登录”才能访问支持文章",
+      "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
     },
     {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "content": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "一个严重的Windows漏洞正被黑客大规模利用",
+      "contentZh": "数以千计的组织已经遭受了 NemesIIS 漏洞攻击。许多人可能还不知道。"
     },
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "content": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "Backblaze客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
+      "contentZh": "Backblaze 也曾在 2021 年意外地在一些网站页面上添加了 Facebook 像素。"
     },
     {
-      "title": "Microsoft president says AI models converse using &quot;language&quot; humans don&#039;t understand",
-      "content": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "titleZh": "",
-      "contentZh": ""
+      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "content": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version [&#8230;]",
+      "titleZh": "《侠盗猎车手6》PS5版首次打折",
+      "contentZh": "您拥有PlayStation 5，但不知为何还没有《侠盗猎车手6》？我知道维恩图上的那个点——尽管它可能很小——是真实存在的，而这个Woot优惠就是为处于那个小区域的人准备的。该零售商正在提供标准PS5版本的数字代码 […]"
     },
     {
-      "title": "Stack Overflow’s boss insists it isn’t dying",
-      "content": "Today, I&#8217;m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack [&#8230;]",
-      "titleZh": "",
-      "contentZh": ""
-    },
-    {
-      "title": "First Love is the most charming synth I’ve played in a long time",
-      "content": "The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful of knobs and oddly shaped buttons scattered almost haphazardly across the front. It seems almost friendly, which is kind of the point. The appropriately named First Love is pitched as a decent option for [&#8230;]",
-      "titleZh": "",
-      "contentZh": ""
+      "title": "Bluesky gets an edit button",
+      "content": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings &#62; Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images [&#8230;]",
+      "titleZh": "Bluesky推出编辑按钮",
+      "contentZh": "Bluesky目前正在测试一种编辑帖子的方法。该功能目前处于测试阶段，您可以通过“设置”&gt;“测试版功能”访问。编辑工具让您在发布帖子后有五分钟的时间进行编辑。您只能更正帖子中的文本。虽然您无法编辑图片……"
     }
   ],
   "vocab": [
@@ -46,6 +46,10 @@
     {
       "word": "exploit",
       "meaning": "利用/漏洞利用"
+    },
+    {
+      "word": "feature",
+      "meaning": "功能/特性"
     },
     {
       "word": "platform",
