@@ -10,7 +10,7 @@
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "content": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "titleZh": "VMware 现在要求使用“已验证权限的登录”才能访问支持文章",
+      "titleZh": "VMware 现在要求使用“经权限验证的登录”才能访问支持文章",
       "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
     },
     {
@@ -26,16 +26,16 @@
       "contentZh": "Backblaze 也曾在 2021 年意外地在一些网站页面上添加了 Facebook 像素。"
     },
     {
-      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-      "content": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version [&#8230;]",
-      "titleZh": "《侠盗猎车手6》PS5版首次打折",
-      "contentZh": "您拥有PlayStation 5，但不知为何还没有《侠盗猎车手6》？我知道维恩图上的那个点——尽管它可能很小——是真实存在的，而这个Woot优惠就是为处于那个小区域的人准备的。该零售商正在提供标准PS5版本的数字代码 […]"
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "content": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
+      "titleZh": "天蓝色是LG RGB LED电视的未来",
+      "contentZh": "LG 将在 2027 年国际消费类电子产品展览会（CES）上展示其 RGB LED 电视的下一代产品，这款产品为天蓝色。116英寸四色微型RGB AI MRGB99电视（这名字真长）的背光将包括一个青色光源，在去年款型所用的红色、绿色和蓝色LED的基础上进行了扩展。搭配 […]"
     },
     {
-      "title": "Bluesky gets an edit button",
-      "content": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings &#62; Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images [&#8230;]",
-      "titleZh": "Bluesky推出编辑按钮",
-      "contentZh": "Bluesky目前正在测试一种编辑帖子的方法。该功能目前处于测试阶段，您可以通过“设置”&gt;“测试版功能”访问。编辑工具让您在发布帖子后有五分钟的时间进行编辑。您只能更正帖子中的文本。虽然您无法编辑图片……"
+      "title": "Gemini’s computer use is now free on Mac",
+      "content": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
+      "titleZh": "Gemini 的电脑版现已在 Mac 上免费提供",
+      "contentZh": "Google 表示，现在 macOS 版 Gemini 应用中已免费提供电脑使用功能，您可以让 Gemini 在电脑上处理繁琐或重复的任务。它在后台窗口中运行，您可以在聊天窗口中看到实时预览，用于执行“从 PDF 中提取规格以填写网页 […]”等操作。"
     }
   ],
   "vocab": [
@@ -46,10 +46,6 @@
     {
       "word": "exploit",
       "meaning": "利用/漏洞利用"
-    },
-    {
-      "word": "feature",
-      "meaning": "功能/特性"
     },
     {
       "word": "platform",

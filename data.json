@@ -1,19 +1,19 @@
 {
-  "updateTime": "2026-12-16 03:56",
-  "pe": 23.7,
+  "updateTime": "2026-12-16 19:59",
+  "pe": 23.5,
   "fearGreed": 67,
-  "maDeviation": -8.09,
-  "rsi": 47.2,
-  "drawdown": -16.97,
+  "maDeviation": NaN,
+  "rsi": NaN,
+  "drawdown": NaN,
   "scores": {
-    "pe": 76,
+    "pe": 78,
     "fg": 23,
-    "ma": 69,
-    "rsi": 51,
-    "dd": 74
+    "ma": 0,
+    "rsi": 0,
+    "dd": 5
   },
-  "total": 57,
-  "multiplier": "1.5x",
+  "total": 30,
+  "multiplier": "0.5x",
   "peHistory": [
     {
       "date": "2026-08-10",
@@ -373,7 +373,7 @@
     },
     {
       "date": "2026-12-16",
-      "pe": 23.7
+      "pe": 23.5
     }
   ],
   "fgHistory": [
