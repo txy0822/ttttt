@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "articles": [
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -10,7 +10,7 @@
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "content": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "titleZh": "VMware 现在要求使用“经权限验证的登录”才能访问支持文章",
+      "titleZh": "VMware 现在要求使用“已验证权限的登录”才能访问支持文章",
       "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
     },
     {
@@ -22,20 +22,20 @@
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "content": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "titleZh": "Backblaze客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
+      "titleZh": "Backblaze的客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
       "contentZh": "Backblaze 也曾在 2021 年意外地在一些网站页面上添加了 Facebook 像素。"
     },
     {
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "content": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
-      "titleZh": "天蓝色是LG RGB LED电视的未来",
-      "contentZh": "LG 将在 2027 年国际消费类电子产品展览会（CES）上展示其 RGB LED 电视的下一代产品，这款产品为天蓝色。116英寸四色微型RGB AI MRGB99电视（这名字真长）的背光将包括一个青色光源，在去年款型所用的红色、绿色和蓝色LED的基础上进行了扩展。搭配 […]"
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "content": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at [&#8230;]",
+      "titleZh": "这款紧凑型45W移动电源内置两条充电线，现价仅30美元",
+      "contentZh": "无论您是想在假期轻装出行，还是想减少日常携带的物品，带内置线缆的便携式充电器都是一款非常实用的配件。即日起至12月31日，在亚马逊使用优惠码K9D6WWD购买黑色款Baseus PicoGo AR11，售价仅为29.29美元（立减50美元）……"
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "content": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
-      "titleZh": "Gemini 的电脑版现已在 Mac 上免费提供",
-      "contentZh": "Google 表示，现在 macOS 版 Gemini 应用中已免费提供电脑使用功能，您可以让 Gemini 在电脑上处理繁琐或重复的任务。它在后台窗口中运行，您可以在聊天窗口中看到实时预览，用于执行“从 PDF 中提取规格以填写网页 […]”等操作。"
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "content": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]",
+      "titleZh": "据报道，Apple Vision Pro 在大多数苹果商店已售罄",
+      "contentZh": "彭博社报道称，Vision Pro 几乎已无法在美国的苹果所有门店提货，这表明苹果可能正在“缩减规模”，转而将注意力转向智能眼镜。有传言称，苹果正在研发一款价格低于3499美元的头显产品，但该产品可能不会在近期推出……"
     }
   ],
   "vocab": [
@@ -46,6 +46,10 @@
     {
       "word": "exploit",
       "meaning": "利用/漏洞利用"
+    },
+    {
+      "word": "launch",
+      "meaning": "推出/发射"
     },
     {
       "word": "platform",
