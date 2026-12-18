@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "articles": [
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -10,7 +10,7 @@
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "content": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "titleZh": "VMware 现在要求使用“已验证权限的登录”才能访问支持文章",
+      "titleZh": "VMware 现在要求使用“经权限验证的登录”才能访问支持文章",
       "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
     },
     {
@@ -22,23 +22,27 @@
     {
       "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "content": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "titleZh": "Backblaze的客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
+      "titleZh": "Backblaze客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
       "contentZh": "Backblaze 也曾在 2021 年意外地在一些网站页面上添加了 Facebook 像素。"
     },
     {
-      "title": "This compact 45W power bank with two built-in cables is down to $30",
-      "content": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at [&#8230;]",
-      "titleZh": "这款紧凑型45W移动电源内置两条充电线，现价仅30美元",
-      "contentZh": "无论您是想在假期轻装出行，还是想减少日常携带的物品，带内置线缆的便携式充电器都是一款非常实用的配件。即日起至12月31日，在亚马逊使用优惠码K9D6WWD购买黑色款Baseus PicoGo AR11，售价仅为29.29美元（立减50美元）……"
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "content": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "titleZh": "Meta的大型人工智能数据中心正在对国会的新许可法进行考验",
+      "contentZh": "为了为Meta计划在路易斯安那州乡村地区建设的数据中心供电，当地公用事业公司Entergy希望新建七座燃气发电厂。这是一个骇人听闻的例子，说明了当公用事业公司试图收回新建基础设施的成本时，耗能型人工智能是如何让附近居民背上更高的电费负担的。路易斯安那州公共事业委员会（LPSC）批准了Entergy的[…]"
     },
     {
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "content": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]",
-      "titleZh": "据报道，Apple Vision Pro 在大多数苹果商店已售罄",
-      "contentZh": "彭博社报道称，Vision Pro 几乎已无法在美国的苹果所有门店提货，这表明苹果可能正在“缩减规模”，转而将注意力转向智能眼镜。有传言称，苹果正在研发一款价格低于3499美元的头显产品，但该产品可能不会在近期推出……"
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "content": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
+      "titleZh": "纽约市通过《派送保障法案》，将限制亚马逊的第三方派送服务",
+      "contentZh": "纽约市议会于周四批准了《派送保护法案》，据《纽约时报》报道，这使纽约成为美国首个对亚马逊及其他公司“最后一英里派送”进行监管的城市。亚马逊数周来一直反对该法案，通过发货标签、网站横幅和推送通知声称该法案将……"
     }
   ],
   "vocab": [
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
     {
       "word": "vulnerability",
       "meaning": "漏洞"
@@ -46,10 +50,6 @@
     {
       "word": "exploit",
       "meaning": "利用/漏洞利用"
-    },
-    {
-      "word": "launch",
-      "meaning": "推出/发射"
     },
     {
       "word": "platform",
