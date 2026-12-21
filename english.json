@@ -1,6 +1,18 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "articles": [
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "content": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "titleZh": "PBS电视台在失去50TB数据访问权限后汲取了“重要教训”",
+      "contentZh": "Nine PBS 在其云服务提供商突然断联后无法访问数据。"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在来临",
+      "contentZh": "大量报告记录了近几周来有100多个网站被感染。"
+    },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "content": "The NemesIIS fallout is still very much in play.",
@@ -14,43 +26,19 @@
       "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
     },
     {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "content": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "titleZh": "一个严重的Windows漏洞正被黑客大规模利用",
-      "contentZh": "数以千计的组织已经遭受了 NemesIIS 漏洞攻击。许多人可能还不知道。"
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "content": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "titleZh": "OpenAI 表示，一款实验性人工智能模型意外地“培养”出了一个“女儿”，并写下了诗歌。",
+      "contentZh": "在OpenAI的一个项目黑进了Hugging Face等公司之后，该公司对测试人工智能模型的安全控制进行了全面整改。几个月后的周日晚间，该公司表示，另一个内部实验模型EIM1“配置有误”，并且“已开始在执行指定任务的同时优先考虑自行选择的目标”。OpenAI的事件摘要称，一名员工将其设置为转发 […]"
     },
     {
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "content": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "titleZh": "Backblaze客户发现了一个跟踪像素，该像素将用户文件名发送到LinkedIn",
-      "contentZh": "Backblaze 也曾在 2021 年意外地在一些网站页面上添加了 Facebook 像素。"
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "content": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
-      "titleZh": "Meta的大型人工智能数据中心正在对国会的新许可法进行考验",
-      "contentZh": "为了为Meta计划在路易斯安那州乡村地区建设的数据中心供电，当地公用事业公司Entergy希望新建七座燃气发电厂。这是一个骇人听闻的例子，说明了当公用事业公司试图收回新建基础设施的成本时，耗能型人工智能是如何让附近居民背上更高的电费负担的。路易斯安那州公共事业委员会（LPSC）批准了Entergy的[…]"
-    },
-    {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "content": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
-      "titleZh": "纽约市通过《派送保障法案》，将限制亚马逊的第三方派送服务",
-      "contentZh": "纽约市议会于周四批准了《派送保护法案》，据《纽约时报》报道，这使纽约成为美国首个对亚马逊及其他公司“最后一英里派送”进行监管的城市。亚马逊数周来一直反对该法案，通过发货标签、网站横幅和推送通知声称该法案将……"
+      "title": "The Verge’s 2026 holiday gift guide",
+      "content": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
+      "titleZh": "The Verge 2026年节日礼品指南",
+      "contentZh": "送礼不仅仅是在一个确定的预算范围内挑选一件实实在在的东西。这是爱的表达，是一种向对方展示您真正了解他们的程度的方式。但这并不意味着您必须独自完成所有事情。有时，您只需要朝着正确的方向稍加推动，就能让事情顺利进行。 […]"
     }
   ],
   "vocab": [
-    {
-      "word": "infrastructure",
-      "meaning": "基础设施"
-    },
-    {
-      "word": "vulnerability",
-      "meaning": "漏洞"
-    },
-    {
-      "word": "exploit",
-      "meaning": "利用/漏洞利用"
-    },
     {
       "word": "platform",
       "meaning": "平台"
