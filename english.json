@@ -1,47 +1,55 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "articles": [
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "content": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "titleZh": "PBS电视台在失去50TB数据访问权限后汲取了“重要教训”",
-      "contentZh": "Nine PBS 在其云服务提供商突然断联后无法访问数据。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在到来",
-      "contentZh": "大量报告记录了最近几周有100多个网站被感染。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "content": "The NemesIIS fallout is still very much in play.",
-      "titleZh": "有史以来最严重的Windows漏洞之一不断受到攻击",
-      "contentZh": "NemesIIS 的影响仍在持续发酵。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "content": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "titleZh": "VMware 现在要求使用“已验证权限的登录”才能访问支持文章",
-      "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "content": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
-      "titleZh": "英伟达丑闻促使国会严厉打击芯片出口",
-      "contentZh": "在英伟达发生重大安全丑闻后，国会已将三项芯片出口管制法案提交给唐纳德·特朗普总统，该丑闻在今年最后几周让立法者们团结起来。众议院周一以331票对0票的表决结果通过了一揽子法案，其中包括《AI OVERWATCH法案》、《MATCH法案》和《芯片……》"
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "content": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "content": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
-      "titleZh": "国会批准无证监视，但宣称变革即将到来",
-      "contentZh": "经过漫长而艰苦的斗争和深夜投票，国会终于成功地重新授权了《外国情报监视法》第702条，这是一项有争议的监视授权，允许联邦政府在没有搜查令的情况下截获外国人的通信。参议院以73票赞成、25票反对的表决结果于周日凌晨通过该法案，此时离午夜刚过不久。唐纳德·特朗普总统预计将……"
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "content": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     }
   ],
   "vocab": [
     {
-      "word": "surveillance",
-      "meaning": "监控"
+      "word": "lawsuit",
+      "meaning": "诉讼"
+    },
+    {
+      "word": "feature",
+      "meaning": "功能/特性"
+    },
+    {
+      "word": "privacy",
+      "meaning": "隐私"
     },
     {
       "word": "platform",

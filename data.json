@@ -1,24 +1,20 @@
 {
-  "updateTime": "2026-12-22 15:13",
-  "pe": 25.5,
+  "updateTime": "2026-12-23 14:48",
+  "pe": 25.1,
   "fearGreed": 84,
-  "maDeviation": -1.27,
-  "rsi": 53.2,
-  "drawdown": -10.65,
+  "maDeviation": NaN,
+  "rsi": NaN,
+  "drawdown": NaN,
   "scores": {
-    "pe": 68,
+    "pe": 70,
     "fg": 9,
-    "ma": 49,
-    "rsi": 40,
-    "dd": 57
+    "ma": 0,
+    "rsi": 0,
+    "dd": 5
   },
-  "total": 44,
-  "multiplier": "1x",
+  "total": 24,
+  "multiplier": "0.5x",
   "peHistory": [
-    {
-      "date": "2026-08-14",
-      "pe": 31.3
-    },
     {
       "date": "2026-08-17",
       "pe": 31.3
@@ -374,13 +370,13 @@
     {
       "date": "2026-12-22",
       "pe": 25.5
+    },
+    {
+      "date": "2026-12-23",
+      "pe": 25.1
     }
   ],
   "fgHistory": [
-    {
-      "date": "2026-08-14",
-      "val": 90
-    },
     {
       "date": "2026-08-17",
       "val": 90
@@ -735,6 +731,10 @@
     },
     {
       "date": "2026-12-22",
+      "val": 84
+    },
+    {
+      "date": "2026-12-23",
       "val": 84
     }
   ]
