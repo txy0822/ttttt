@@ -1,55 +1,47 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "articles": [
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "content": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "PBS电视台在失去50TB数据访问权限后汲取了“重要教训”",
+      "contentZh": "Nine PBS 在其云服务提供商突然消失后无法访问数据。"
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在到来",
+      "contentZh": "大量报告记录了近几周来有100多个网站遭到感染。"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "content": "The NemesIIS fallout is still very much in play.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "有史以来最严重的Windows漏洞之一不断受到攻击",
+      "contentZh": "NemesIIS 的影响仍在持续发酵。"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "content": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "VMware 现在要求使用“经权限验证的登录”才能访问支持文章",
+      "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
     },
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "content": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
-      "titleZh": "",
-      "contentZh": ""
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "content": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
+      "titleZh": "SpaceX表示，其故意放慢了乌克兰的Starlink速度，“以防止滥用”",
+      "contentZh": "SpaceX 没有回答是埃隆·马斯克（Elon Musk）在推特上发文称“真相是战争中的第一个牺牲品”，还是唐纳德·特朗普（Donald Trump）要求改变星链在乌克兰的运作方式，但该公司就 10 月份的降速措施（该措施限制了与高速移动设备的连接）及其具体方式做出了一些澄清。SpaceX 的帖子解释了商业 […]"
     },
     {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "content": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
-      "titleZh": "",
-      "contentZh": ""
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "content": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
+      "titleZh": "特斯拉向私人买家交付首辆无方向盘的Cybercab",
+      "contentZh": "今天，一辆特斯拉Cybercab自动驾驶抵达了德州奥斯汀的房地产经纪人Matt Holm家中，该公司称这是首辆完全无人驾驶的车辆交付给私人买家。Cybercab从超级工厂自动驾驶到车主家中，这是第二辆能够自主交付的车辆……"
     }
   ],
   "vocab": [
     {
-      "word": "lawsuit",
-      "meaning": "诉讼"
-    },
-    {
-      "word": "feature",
-      "meaning": "功能/特性"
-    },
-    {
-      "word": "privacy",
-      "meaning": "隐私"
+      "word": "autonomous",
+      "meaning": "自主的"
     },
     {
       "word": "platform",
