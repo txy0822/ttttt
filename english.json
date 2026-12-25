@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "articles": [
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -10,14 +10,14 @@
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在到来",
-      "contentZh": "大量报告记录了近几周来有100多个网站遭到感染。"
+      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击的新时代正在到来",
+      "contentZh": "大量报告记录了近几周内有100多个网站遭到感染。"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "content": "The NemesIIS fallout is still very much in play.",
       "titleZh": "有史以来最严重的Windows漏洞之一不断受到攻击",
-      "contentZh": "NemesIIS 的影响仍在持续发酵。"
+      "contentZh": "NemesIIS 的影响仍在持续。"
     },
     {
       "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -26,22 +26,26 @@
       "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
     },
     {
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "content": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
-      "titleZh": "SpaceX表示，其故意放慢了乌克兰的Starlink速度，“以防止滥用”",
-      "contentZh": "SpaceX 没有回答是埃隆·马斯克（Elon Musk）在推特上发文称“真相是战争中的第一个牺牲品”，还是唐纳德·特朗普（Donald Trump）要求改变星链在乌克兰的运作方式，但该公司就 10 月份的降速措施（该措施限制了与高速移动设备的连接）及其具体方式做出了一些澄清。SpaceX 的帖子解释了商业 […]"
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "content": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+      "titleZh": "Rabbit R1通过OS3软件大改版实现了“重生”",
+      "contentZh": "Rabbit对R1进行了更新，R1是首批上市的专用人工智能小工具之一，Rabbit为其配备了新软件，称之为这款反响不佳的硬件的“重生”。OS3（Rabbit称之为“代理操作系统”）已在R1上推出，此前已于9月在macOS、Windows和Linux上推出。当[…]"
     },
     {
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "content": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
-      "titleZh": "特斯拉向私人买家交付首辆无方向盘的Cybercab",
-      "contentZh": "今天，一辆特斯拉Cybercab自动驾驶抵达了德州奥斯汀的房地产经纪人Matt Holm家中，该公司称这是首辆完全无人驾驶的车辆交付给私人买家。Cybercab从超级工厂自动驾驶到车主家中，这是第二辆能够自主交付的车辆……"
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "content": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
+      "titleZh": "Aqara功能丰富的智能恒温器今日限时七五折优惠",
+      "contentZh": "如果您的取暖费在这个冬天已经开始攀升，那么智能恒温器就是一种在不牺牲舒适度的前提下，有可能控制能源成本的方法。Aqara 的恒温器集线器 W200 是一款功能特别丰富的选择，从现在起到今天（12 月 24 日）结束，它在亚马逊上的售价将达到历史最低的 119.99 美元（立减 40 美元）。Aqara 的 […]"
     }
   ],
   "vocab": [
     {
-      "word": "autonomous",
-      "meaning": "自主的"
+      "word": "launch",
+      "meaning": "推出/发射"
+    },
+    {
+      "word": "feature",
+      "meaning": "功能/特性"
     },
     {
       "word": "platform",
