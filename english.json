@@ -1,17 +1,23 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "articles": [
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "content": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "titleZh": "2026 年是人工智能永远改变安全的一年",
+      "contentZh": "人工智能在当今安全体系中的作用：优点、缺点和炒作。"
+    },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "content": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "titleZh": "PBS电视台在失去50TB数据的访问权限后汲取了“重要教训”",
+      "titleZh": "PBS电视台在失去50TB数据访问权限后汲取了“重要教训”",
       "contentZh": "Nine PBS 在其云服务提供商突然消失后无法访问数据。"
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击的新时代正在来临",
-      "contentZh": "大量报告记录了近几周来有100多个网站被感染。"
+      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在到来",
+      "contentZh": "大量报告记录表明，近几周内有100多个网站遭到感染。"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -20,28 +26,26 @@
       "contentZh": "NemesIIS 的影响仍在持续发酵。"
     },
     {
-      "title": "VMware now requires “entitlement-verified logins” to access support articles",
-      "content": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "titleZh": "VMware 现在要求使用“已验证权限的登录”才能访问支持文章",
-      "contentZh": "博通告诉Ars，这将提升“平台安全性”。"
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "content": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
+      "titleZh": "Apple Watch Series 12在新年到来之际再次降至超值价",
+      "contentZh": "如果您在今年圣诞节没有收到心仪的Apple Watch，在新年来临之际，您仍然可以以优惠得多的价格犒劳自己一块。目前，亚马逊、百思买和塔吉特再次以299美元（立减100美元）的价格销售42毫米、支持GPS的Apple Watch Series 12，这是其最优惠的价格 […]"
     },
     {
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "content": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it [&#8230;]",
-      "titleZh": "最新的Yoto Mini是我孩子的最爱（也是唯一）的小玩意",
-      "contentZh": "Yoto Mini是我在生孩子之前就想找个借口试用的设备之一。我的意思是，看看它就知道了。现在，我有一个快三岁的孩子，他非常喜欢音乐。自从[…]以来，我的儿子一直在使用最新一代的Yoto音乐播放器。"
-    },
-    {
-      "title": "How China’s EVs became an existential threat to the US",
-      "content": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in [&#8230;]",
-      "titleZh": "中国电动汽车如何成为对美国的生存威胁",
-      "contentZh": "很少有人像迈克尔·邓恩那样近距离地观察全球汽车行业的转型。迈克尔是传奇的《大众机械》汽车间谍吉姆·邓恩的儿子，他在底特律长大，驾驶着父亲的逃逸车，与父亲一起追寻伪装的原型车。在大学学习中文后，Michael Dunne搬到了中国 […]"
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "content": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]",
+      "titleZh": "施普林格·自然集团的网站在遭受网络攻击后已离线多日",
+      "contentZh": "据Bleeping Computer报道，自出版商于12月24日发现网络攻击以来，《自然》、BioMed Central以及施普林格·自然旗下的其他网站已无法访问三天。施普林格·自然（Springer Nature）周五在LinkedIn上发帖称，在调查网络安全事件期间，该公司“主动暂停了一些系统”，并指出“目前尚无……”。"
     }
   ],
   "vocab": [
     {
-      "word": "platform",
-      "meaning": "平台"
+      "word": "cybersecurity",
+      "meaning": "网络安全"
+    },
+    {
+      "word": "investigate",
+      "meaning": "调查"
     }
   ]
 }
