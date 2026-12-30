@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "articles": [
     {
       "title": "2026 was the year that AI changed security forever",
       "content": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "titleZh": "2026 年是人工智能永远改变安全的一年",
-      "contentZh": "人工智能在当今安全体系中的作用：优点、缺点和炒作。"
+      "contentZh": "人工智能在当今安全体系中作用的利弊与炒作。"
     },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "content": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "titleZh": "PBS电视台在失去50TB数据访问权限后汲取了“重要教训”",
-      "contentZh": "Nine PBS 在其云服务提供商突然消失后无法访问数据。"
+      "titleZh": "PBS电视台在失去50TB数据的访问权限后汲取了“重要教训”",
+      "contentZh": "Nine PBS 在其云服务提供商突然断联后无法访问数据。"
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
       "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在到来",
-      "contentZh": "大量报告记录表明，近几周内有100多个网站遭到感染。"
+      "contentZh": "大量报告记录了近几周内有100多个网站遭到感染。"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -26,26 +26,17 @@
       "contentZh": "NemesIIS 的影响仍在持续发酵。"
     },
     {
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "content": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
-      "titleZh": "Apple Watch Series 12在新年到来之际再次降至超值价",
-      "contentZh": "如果您在今年圣诞节没有收到心仪的Apple Watch，在新年来临之际，您仍然可以以优惠得多的价格犒劳自己一块。目前，亚马逊、百思买和塔吉特再次以299美元（立减100美元）的价格销售42毫米、支持GPS的Apple Watch Series 12，这是其最优惠的价格 […]"
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "content": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;]",
+      "titleZh": "特朗普对古巴的打击使关键的能源运输路线面临风险",
+      "contentZh": "本周，特朗普政府对古巴军事设施的袭击突然使主要石油和天然气航线的安全受到质疑。美国是世界上最大的用于发电和供暖的液化天然气（LNG）出口国，几乎所有液化天然气都从墨西哥湾沿岸运出，并经过古巴附近。 […]"
     },
     {
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "content": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]",
-      "titleZh": "施普林格·自然集团的网站在遭受网络攻击后已离线多日",
-      "contentZh": "据Bleeping Computer报道，自出版商于12月24日发现网络攻击以来，《自然》、BioMed Central以及施普林格·自然旗下的其他网站已无法访问三天。施普林格·自然（Springer Nature）周五在LinkedIn上发帖称，在调查网络安全事件期间，该公司“主动暂停了一些系统”，并指出“目前尚无……”。"
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "content": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+      "titleZh": "Meta 的人工智能主管称人类“愚蠢”，并预测了一个人类不再工作的后人工智能社会",
+      "contentZh": "据《纽约时报》报道，今年在一场私人活动上，Meta 29 岁的人工智能主管 Alexandr Wang 对一群初创企业创始人表示，他所在的公司和其他公司正在开发的人工智能在某个时候“显然”会超越他们的能力。在该报获得的录音中，他说：“我们真是太蠢了。人类是如此……"
     }
   ],
-  "vocab": [
-    {
-      "word": "cybersecurity",
-      "meaning": "网络安全"
-    },
-    {
-      "word": "investigate",
-      "meaning": "调查"
-    }
-  ]
+  "vocab": []
 }
