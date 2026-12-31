@@ -1,42 +1,47 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "articles": [
     {
       "title": "2026 was the year that AI changed security forever",
       "content": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "titleZh": "2026 年是人工智能永远改变安全的一年",
-      "contentZh": "人工智能在当今安全体系中作用的利弊与炒作。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "content": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "titleZh": "PBS电视台在失去50TB数据的访问权限后汲取了“重要教训”",
-      "contentZh": "Nine PBS 在其云服务提供商突然断联后无法访问数据。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在到来",
-      "contentZh": "大量报告记录了近几周内有100多个网站遭到感染。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "content": "The NemesIIS fallout is still very much in play.",
-      "titleZh": "有史以来最严重的Windows漏洞之一不断受到攻击",
-      "contentZh": "NemesIIS 的影响仍在持续发酵。"
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "content": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;]",
-      "titleZh": "特朗普对古巴的打击使关键的能源运输路线面临风险",
-      "contentZh": "本周，特朗普政府对古巴军事设施的袭击突然使主要石油和天然气航线的安全受到质疑。美国是世界上最大的用于发电和供暖的液化天然气（LNG）出口国，几乎所有液化天然气都从墨西哥湾沿岸运出，并经过古巴附近。 […]"
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "content": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     },
     {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "content": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
-      "titleZh": "Meta 的人工智能主管称人类“愚蠢”，并预测了一个人类不再工作的后人工智能社会",
-      "contentZh": "据《纽约时报》报道，今年在一场私人活动上，Meta 29 岁的人工智能主管 Alexandr Wang 对一群初创企业创始人表示，他所在的公司和其他公司正在开发的人工智能在某个时候“显然”会超越他们的能力。在该报获得的录音中，他说：“我们真是太蠢了。人类是如此……"
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "content": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
+      "titleZh": "",
+      "contentZh": ""
     }
   ],
-  "vocab": []
+  "vocab": [
+    {
+      "word": "announce",
+      "meaning": "宣布"
+    }
+  ]
 }
