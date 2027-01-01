@@ -1,47 +1,42 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "articles": [
     {
       "title": "2026 was the year that AI changed security forever",
       "content": "The good, the bad, and the hype of AI's role in today's security regimens.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "2026 年是人工智能永远改变安全格局的一年",
+      "contentZh": "人工智能在当今安全体系中作用的利弊与炒作。"
     },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "content": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "PBS电视台在失去50TB数据访问权限后汲取了“重要教训”",
+      "contentZh": "Nine PBS 在其云服务提供商突然断联后无法访问数据。"
     },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "content": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "一个更卑鄙、更隐蔽的支付卡盗刷攻击新时代正在到来",
+      "contentZh": "大量报告记录了最近几周有100多个网站被感染。"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "content": "The NemesIIS fallout is still very much in play.",
-      "titleZh": "",
-      "contentZh": ""
+      "titleZh": "有史以来最严重的Windows漏洞之一不断受到攻击",
+      "contentZh": "NemesIIS 的影响仍在持续发酵。"
     },
     {
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "content": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on [&#8230;]",
-      "titleZh": "",
-      "contentZh": ""
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "content": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#8230;]",
+      "titleZh": "是什么原因导致加利福尼亚州的暴风雨严重到需要推迟玫瑰花车游行？",
+      "contentZh": "加利福尼亚州正遭受连绵不绝的降雨侵袭，一系列风暴将持续肆虐该州，直至元旦。美国国家气象局（NWS）预测“极端降雨量可能给南加州沿海地区带来危及生命的山洪”，因此官员们推迟了年度玫瑰游行。自……以来，这场游行几乎每年1月1日都在帕萨迪纳举行。"
     },
     {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "content": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
-      "titleZh": "",
-      "contentZh": ""
+      "title": "2026: a year in art on The Verge",
+      "content": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]",
+      "titleZh": "2026年：The Verge的艺术之年",
+      "contentZh": "2026年是数据中心遭遇强烈反弹的一年，也是苹果公司成立50周年、变态眼镜、Mamdani市长以及每天似乎都有新的AI震荡和无稽之谈的一年。我们与The Verge合作，为一篇关于3D打印枪支的文章制作了一条3D打印的加德斯顿响尾蛇，我们还品尝并享受了一款美味的特朗普手机…… […]"
     }
   ],
-  "vocab": [
-    {
-      "word": "announce",
-      "meaning": "宣布"
-    }
-  ]
+  "vocab": []
 }
